@@ -16,7 +16,7 @@ export const connectMySQL = async () => {
     try {
         await sequelize.authenticate();
         console.log("✅ MySQL connected successfully!");
-        await sequelize.sync({ alter: true }); 
+        // await sequelize.sync({ alter: true }); 
         console.log("✅ Tables synced");
     } catch (error) {
         console.error("❌ Error connecting to MySQL:", error);

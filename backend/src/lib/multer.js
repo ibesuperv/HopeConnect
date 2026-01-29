@@ -1,3 +1,4 @@
+// multer.js
 import { CloudinaryStorage } from "multer-storage-cloudinary";
 import multer from "multer";
 import cloudinary from "./cloudinary.js";
